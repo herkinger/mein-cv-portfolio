@@ -1,7 +1,7 @@
 {
   "cvLanguage": "en",
   "meta": {
-    "pageTitle": "Lorem Musterfrau — CV"
+    "pageTitle": "Hannah Erkinger — CV"
   },
   "ariaNavbarLabel": "Main",
   "sectionTitles": {
@@ -14,13 +14,13 @@
     "generalInformation": "General Information"
   },
   "person": {
-    "firstName": "Lorem",
-    "lastName": "Musterfrau",
-    "jobTitle": "Junior Web Developer",
-    "quote": "Lorem ipsum dolor sit amet, consectetur adipiscing elit — I build simple, clear websites.",
-    "email": "lorem.musterfrau@email.com",
-    "phone": "+43 664 1234567",
-    "address": "Lorem ipsum 12, 8010 Graz"
+    "firstName": "Hannah",
+    "lastName": "Erkinger",
+    "jobTitle": "Grafic Designer & Environment Artist",
+    "quote": "I'm not in this world to live up to your expectations and you're not in this world to live up to mine. - Bruce Lee",
+    "email": "hannah.erkinger@gmail.com",
+    "phone": "+43 699 10622766",
+    "address": "Kahngasse 12/2/33, 8010 Graz"
   },
   "photo": {
     "src": "/images/me.png",
@@ -54,45 +54,70 @@
   ],
   "experience": [
     {
-      "role": "Intern Web Developer",
-      "company": "Beispiel GmbH",
-      "start": "2024-03",
-      "end": "2024-08",
-      "description": "Built landing pages with HTML and CSS, and fixed small UI bugs."
+      "role": "Grafic Designer & Environment Artist",
+      "company": "Bongfish GmbH",
+      "start": "2015",
+      "end": "2026",
+      "description": "2D assets, processing of promotional materials, UI/UX and creating textures for ingame graphics."
     },
+
     {
-      "role": "Retail Associate",
-      "company": "Shop AG",
-      "start": "2022-01",
-      "end": "2024-02",
-      "description": "Customer service and day-to-day team coordination."
+      "role": "Grafic Designer / Freelancer",
+      "company": "Sonntagsblatt Pluss",
+      "start": "2014",
+      "end":"2014",
+      "description": "Working on 2D assets and graphics for a magazine."
+    },
+
+    {
+      "role": "Grafic Design Intern",
+      "company": "ShotShotShot OG",
+      "start": "2013",
+      "end": "2014",
+      "description": "learning the basics of marketing design. How to use graphics design in motion design and advertisements."
     }
+
   ],
   "education": [
     {
-      "degree": "Web Development Course",
-      "school": "Digitalhilfe Academy",
-      "start": "2025-01",
-      "end": "2025-06",
-      "description": "HTML, CSS, JavaScript, and building a personal CV site."
+      "degree": "Coding & More",
+      "school": "ZAM-Steiermark",
+      "start": "2026",
+      "end": "2027",
+      "description": "technical prequalification course for the IT-field."
+    },
+    {
+      "degree": "Webdesign Course",
+      "school": "WIFI Graz",
+      "start":"start of 2014",
+      "end": "one month after",
+      "description": "Basics in webdesign, completed with excellent success."
+    },
+    {
+      "degree": "Grafic- and Communication Design",
+      "school": "HTBLVA Ortwein",
+      "start": "2010",
+      "end": "2014",
+      "description": "Basics in Grafic- and Communication Designs, internship at a company."
     }
+
   ],
-  "skills": ["HTML", "CSS", "JavaScript", "Lorem ipsum"],
-  "softSkills": ["Teamwork", "Communication", "Problem solving", "Lorem ipsum"],
+  "skills": ["Photoshop", "Illustrator", "InDesign", "After Effects","Davinci Resolve"],
+  "softSkills": ["Teamwork", "Precision to detail", "Learning new tools", "Independent work"],
   "languages": [
     { "name": "German", "level": "Native" },
     { "name": "English", "level": "B2" }
   ],
   "generalInformation": [
-    { "label": "Nationality", "value": "Lorem ipsum" },
-    { "label": "Birthdate", "value": "1995-06-15" },
+    { "label": "Nationality", "value": "Austrian" },
+    { "label": "Birthdate", "value": "1989-10-18" },
     { "label": "Driving license", "value": "Class B" },
-    { "label": "Status", "value": "Lorem ipsum" }
+    { "label": "Status", "value": "Open for work" }
   ],
   "cvDownload": {
     "heading": "Download my CV",
     "buttonLabel": "Open PDF",
-    "file": "/cv-pdf/cv.pdf"
+    "file": "public/cv-pdf/cv.pdf"
   },
   "footer": {
     "backToTop": {
