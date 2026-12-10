@@ -24,7 +24,7 @@
   },
   "photo": {
     "src": "/images/me.png",
-    "alt": "Stylized avatar of Lorem Musterfrau, a woman with curly brown hair and round black glasses"
+    "alt": "Image of Hannah Erkinger, a woman with ashblonde hair and glasses with a lovely smile."
   },
   "navigationElement": [
     {
@@ -50,6 +50,11 @@
       "label": "Key facts",
       "href": "#key-facts",
       "confetti": { "emojis": ["💡", "⚡️", "🗝️"], "confettiNumber": 60 }
+    },
+    {
+      "label": "Download CV",
+      "href": "#cv-download",
+      "confetti": { "emojis": ["💗", "✨", "☄️"], "confettiNumber": 30 }
     }
   ],
   "experience": [
