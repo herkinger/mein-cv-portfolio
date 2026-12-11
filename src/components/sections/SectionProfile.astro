@@ -38,6 +38,7 @@ const photoSrc = `${import.meta.env.BASE_URL.replace(/\/$/, '')}/${photo.src.rep
 				email={person.email}
 				phone={person.phone}
 				address={person.address}
+				portfolio={person.portfolio}
 			/>
 		</Card>
 	</div>
@@ -66,10 +67,11 @@ const photoSrc = `${import.meta.env.BASE_URL.replace(/\/$/, '')}/${photo.src.rep
 	}
 
 	.profile-title {
-		font-family: var(--font-hand);
-		font-size: 1.85rem;
-		font-weight: 600;
-		color: var(--purple-text);
+		font-family: Raleway,sans-serif;
+		font-size: 1.2rem;
+		text-transform:uppercase;
+		font-weight: 800;
+		color: #3a677c;
 		margin: 0;
 	}
 
@@ -91,6 +93,7 @@ const photoSrc = `${import.meta.env.BASE_URL.replace(/\/$/, '')}/${photo.src.rep
 	/* Card grows to fill the row beside the photo */
 	.profile-row :global(.card) {
 		flex: 1 1 12rem;
+		height: 10rem;
 	}
 
 	/* Keep photo under 150 KB (e.g. TinyPNG) and write a real alt in cv-raw-data.json */
@@ -101,10 +104,10 @@ const photoSrc = `${import.meta.env.BASE_URL.replace(/\/$/, '')}/${photo.src.rep
 		width: 10rem;
 		height: 10rem;
 		object-fit: cover;
-		border-radius: 50%;
-		border: 2px solid var(--photo-border);
+		border-radius: 5%;
+		border: 0px solid var(--photo-border);
 		flex-shrink: 0;
-		background: var(--purple-soft);
+		background: transparent;
 	}
 
 	/* Phone: photo and contact stacked, both centered */

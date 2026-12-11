@@ -20,7 +20,8 @@
     "quote": "I'm not in this world to live up to your expectations and you're not in this world to live up to mine. - Bruce Lee",
     "email": "hannah.erkinger@gmail.com",
     "phone": "+43 699 10622766",
-    "address": "Kahngasse 12/2/33, 8010 Graz"
+    "address": "Kahngasse 12/2/33, 8010 Graz",
+    "portfolio":"herkinger.art"
   },
   "photo": {
     "src": "/images/me.png",
@@ -30,7 +31,7 @@
     {
       "label": "About",
       "href": "#about",
-      "confetti": { "emojis": ["✨"], "emojiSize": 15, "confettiNumber": 800 }
+      "confetti": { "emojis": ["✨"], "emojiSize": 15, "confettiNumber": 70 }
     },
     {
       "label": "Professional Experience",

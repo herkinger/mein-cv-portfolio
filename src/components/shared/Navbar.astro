@@ -122,9 +122,9 @@ const { links, ariaNavbarLabel } = Astro.props;
 		/* Sits above the CV content when the two overlap. */
 		z-index: 10;
 		/* Cream background. --paper is defined in cv-global-styles.css. */
-		background: var(--paper);
+		background: #000;
 		/* Purple line under the whole bar. */
-		border-bottom: 2px solid var(--purple);
+		/*border-bottom: 2px solid var(--purple);*/
 		/* Inner space: a little on top and bottom, --space on the sides. */
 		padding: 0.65rem var(--space);
 	}
@@ -135,7 +135,7 @@ const { links, ariaNavbarLabel } = Astro.props;
 		/* Center pills on the cross axis when they wrap. */
 		align-items: center;
 		/* If they do not fit, they wrap onto the next line. */
-		flex-wrap: wrap;
+		flex-wrap: nowrap;
 		/* The group of links is centered horizontally. */
 		justify-content: center;
 		/* Space between links: 0.4rem vertical, 0.5rem horizontal. */

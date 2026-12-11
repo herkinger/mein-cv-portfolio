@@ -40,21 +40,24 @@ const fireConfetti = confetti
 		align-items: center;
 		justify-content: center;
 		/* Title font, defined in the global styles. */
-		font-family: var(--font-title);
+		font-family: Montserrat, arial, sans-serif;
 		/* A bit heavier than normal text. */
-		font-weight: 500;
+		font-weight: 600;
 		/* Size of the link text. */
-		font-size: 1rem;
+		font-size: 16px;
 		/* Tight line height, so the pill stays compact. */
 		line-height: 1;
 		/* No underline. */
 		text-decoration: none;
+		text-transform:uppercase;
 		/* Blue link color. */
-		color: var(--link);
-		/* Very light purple background, like a pill. */
-		background: var(--purple-soft);
+		color: #fff;
+		/* Very light purple background, like a pill. 
+		background: var(--purple-soft);*/
 		/* 999px makes the corners fully round. */
-		border-radius: 999px;
+		border-radius: 5px;
+		/* border-style: solid; */
+		/* border-color:black; */
 		/* Space between the text and the edge of the pill. */
 		padding: 0.35rem 0.75rem;
 		/* The link text stays on one line. */
@@ -63,20 +66,20 @@ const fireConfetti = confetti
 
 	.pill:hover {
 		/* On hover: highlighter-yellow background. */
-		background: var(--yellow);
+		/*background: var(--yellow);*/
 		/* Dark ink text, readable on the yellow. */
-		color: var(--ink);
+		color: #27e4bc;
 	}
 
 	/* Link of the section on screen: stays purple, including on hover. */
 	.pill[aria-current='true'],
 	.pill[aria-current='true']:hover {
 		/* AAA text on soft purple. */
-		color: var(--purple-text);
+		color: #3a677c;
 		/* Light purple background, instead of the hover yellow. */
-		background: var(--purple-soft);
-		/* Inner outline uses decorative light purple. */
-		box-shadow: inset 0 0 0 2px var(--purple);
+		background: #27e4bc;
+		/* Inner outline uses decorative light purple. 
+		box-shadow: inset 0 0 0 2px var(--purple);*/
 	}
 
 	.pill:focus-visible {
