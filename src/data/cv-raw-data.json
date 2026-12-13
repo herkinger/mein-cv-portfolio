@@ -39,7 +39,7 @@
       "confetti": {
         "confettiColors": ["#ff0a54", "#ff477e", "#ff7096", "#ff85a1", "#fbb1bd"],
         "confettiRadius": 6,
-        "confettiNumber": 120
+        "confettiNumber": 100
       }
     },
     {
@@ -60,27 +60,35 @@
   ],
   "experience": [
     {
-      "role": "Grafic Designer & Environment Artist",
+      "role": "Grafic Designer & Level Artist",
       "company": "Bongfish GmbH",
-      "start": "2015",
+      "start": "2015 - ",
       "end": "2026",
       "description": "2D assets, processing of promotional materials, UI/UX and creating textures for ingame graphics."
     },
 
     {
-      "role": "Grafic Designer / Freelancer",
-      "company": "Sonntagsblatt Pluss",
-      "start": "2014",
-      "end":"2014",
+      "role": "Grafic Designer",
+      "company": "Sonntagsblatt Plus",
+      "start":"2014",
+      "end": "",
       "description": "Working on 2D assets and graphics for a magazine."
     },
 
     {
-      "role": "Grafic Design Intern",
+      "role": "Grafik Design Praktikum (6 Monate)",
       "company": "ShotShotShot OG",
-      "start": "2013",
+      "start": "2013 - ",
       "end": "2014",
-      "description": "learning the basics of marketing design. How to use graphics design in motion design and advertisements."
+      "description": "Vertiefendes Praktikum im Bereich Marketing und Werbung."
+    },
+
+    {
+      "role": "Grafik Design Praktikum (~2 Wochen)",
+      "company": "ShotShotShot OG",
+      "start": "2012",
+      "end": "",
+      "description": "Vertiefendes Praktikum im Bereich Marketing und Werbung. Im Rahmen des Kolleg für Grafik- und Kommunikationsdesign der HTBLVA Ortwein."
     }
 
   ],
@@ -88,21 +96,21 @@
     {
       "degree": "Coding & More",
       "school": "ZAM-Steiermark",
-      "start": "2026",
-      "end": "2027",
+      "start":"2026",
+      "end": "",
       "description": "technical prequalification course for the IT-field."
     },
     {
       "degree": "Webdesign Course",
       "school": "WIFI Graz",
-      "start":"start of 2014",
-      "end": "one month after",
+      "start": "2014",
+      "end": "",
       "description": "Basics in webdesign, completed with excellent success."
     },
     {
       "degree": "Grafic- and Communication Design",
       "school": "HTBLVA Ortwein",
-      "start": "2010",
+      "start": "2010 - ",
       "end": "2014",
       "description": "Basics in Grafic- and Communication Designs, internship at a company."
     }
@@ -116,7 +124,7 @@
   ],
   "generalInformation": [
     { "label": "Nationality", "value": "Austrian" },
-    { "label": "Birthdate", "value": "1989-10-18" },
+    { "label": "Birthdate", "value": "18.10.1989" },
     { "label": "Driving license", "value": "Class B" },
     { "label": "Status", "value": "Open for work" }
   ],

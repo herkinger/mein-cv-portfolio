@@ -17,10 +17,14 @@ const { title, items } = Astro.props;
 			items.map((job) => (
 				<li class="experience-item">
 					<h4 class="experience-role">
-						{job.role} · {job.company}
+						{job.role}
+					</h4>
+
+					<h4 class="b">
+						{job.company}
 					</h4>
 					<p class="experience-meta">
-						{job.start} – {job.end}
+						{job.start}{job.end}
 					</p>
 					<p>{job.description}</p>
 				</li>
@@ -59,9 +63,9 @@ const { title, items } = Astro.props;
 	}
 
 	.experience-meta {
-		font-family: var(--font-hand);
-		font-size: 1.1rem;
-		color: var(--purple-text);
+		font-family: Raleway, sans-serif;
+		font-weight: 600;
+		color: #3a677c;
 		margin: 0;
 	}
 

@@ -16,11 +16,15 @@ const { title, items } = Astro.props;
 		{
 			items.map((entry) => (
 				<li class="education-item">
-					<h4 class="education-degree">
-						{entry.degree} · {entry.school}
+					<h3 class="education-degree">
+						{entry.degree}
+					</h3>
+
+					<h4 class="b">
+						{entry.school}
 					</h4>
 					<p class="education-meta">
-						{entry.start} – {entry.end}
+						{entry.start}{entry.end}
 					</p>
 					<p>{entry.description}</p>
 				</li>
@@ -59,9 +63,10 @@ const { title, items } = Astro.props;
 	}
 
 	.education-meta {
-		font-family: var(--font-hand);
+		font-family: Raleway, sans-serif;
+		font-weight: 600;
+		color: #3a677c;
 		font-size: 1.1rem;
-		color: var(--purple-text);
 		margin: 0;
 	}
 

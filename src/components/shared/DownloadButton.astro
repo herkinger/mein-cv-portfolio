@@ -53,18 +53,19 @@ const pdfHref = `${import.meta.env.BASE_URL.replace(/\/$/, '')}/${file.replace(/
 			Lightest stop stays at #7a5aa0 (~5.5:1 with white).
 			Do not use --purple / --purple-soft here — too light for white text.
 		*/
-		color: #ffffff;
+		color: #27e4bc;
 		/* Soft dark edge so letters stay clear on the shine. */
 		text-shadow: 0 1px 1px rgba(0, 0, 0, 0.35);
-		/* Purple metallic shine (dark only — AA-safe with white text). */
+		background-color:#000;
+		/* Purple metallic shine (dark only — AA-safe with white text). 
 		background-image: linear-gradient(
 			160deg,
-			#263739,
-			#3b5e60,
-			#569a7c,
-			#3b5e60,
-			#263739
-		);
+			#060809,
+			#161717,
+			#334343,
+			#161717,
+			#060809
+		);*/
 		/* Gradient fills the button. */
 		background-size: 100% 100%;
 		background-position: center;
@@ -90,27 +91,28 @@ const pdfHref = `${import.meta.env.BASE_URL.replace(/\/$/, '')}/${file.replace(/
 	/* Mouse hover or keyboard focus — invert: light purple + black text (AA). */
 	.download-button:hover,
 	.download-button:focus-visible {
-		color: #000000;
-		text-shadow: 0 1px 0 rgba(255, 255, 255, 0.6);
+		color: #ffffff;
+		background-color:#27e4bc;
+		/* text-shadow: 0 1px 0 rgba(255, 255, 255, 0.6); 
 		background-image: linear-gradient(
 			160deg,
-			#c4a8de,
-			#efe6f7,
-			#ffffff,
-			#efe6f7,
-			#c4a8de
-		);
+			#335255,
+			#397164,
+			#43c0a3,
+			#397164,
+			#335255
+		);*/
 		background-size: 140% 140%;
 		border-color: var(--purple-text);
-		box-shadow:
+		/* box-shadow:
 			0 8px 16px rgba(0, 0, 0, 0.16),
 			inset 0 -2px 4px rgba(90, 64, 121, 0.2),
-			inset 0 1px 1px rgba(255, 255, 255, 0.8);
+			inset 0 1px 1px rgba(255, 255, 255, 0.8); */
 	}
 
-	/* Keyboard Tab only — ring around the button. */
+	/* Keyboard Tab only — ring around the button. 
 	.download-button:focus-visible {
 		outline: 2px solid var(--purple-focus);
 		outline-offset: 3px;
-	}
+	}*/
 </style>
