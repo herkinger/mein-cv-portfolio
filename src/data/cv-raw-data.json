@@ -64,7 +64,7 @@
       "company": "Bongfish GmbH",
       "start": "2015 - ",
       "end": "2026",
-      "description": "2D assets, processing of promotional materials, UI/UX and creating textures for ingame graphics."
+      "description": "I was responsible for 2D assets, processing of promotional materials, UI/UX and creating textures for ingame graphics."
     },
 
     {
@@ -72,7 +72,15 @@
       "company": "Sonntagsblatt Plus",
       "start":"2014",
       "end": "",
-      "description": "Working on 2D assets and graphics for a magazine."
+      "description": "2D assets and designs for a magazine."
+    },
+
+    {
+      "role": "The Next Great Starship Contest",
+      "company": "Robert Space Industry",
+      "start":"2013 - ",
+      "end": "2014",
+      "description": "As a texture artist and illustrator I was working on textures for 3D models for our submissions. Placing 4th."
     },
 
     {
@@ -80,7 +88,7 @@
       "company": "ShotShotShot OG",
       "start": "2013 - ",
       "end": "2014",
-      "description": "Vertiefendes Praktikum im Bereich Marketing und Werbung."
+      "description": "Continuation of learning the basics of marketing design. How to use graphics design in motion design and advertisements."
     },
 
     {
@@ -88,7 +96,7 @@
       "company": "ShotShotShot OG",
       "start": "2012",
       "end": "",
-      "description": "Vertiefendes Praktikum im Bereich Marketing und Werbung. Im Rahmen des Kolleg für Grafik- und Kommunikationsdesign der HTBLVA Ortwein."
+      "description": "During the course of the “Graphics and Communication Design” of the HTBLVA Ortwein, I had to do an internship to gather experience in the field."
     }
 
   ],
@@ -98,21 +106,21 @@
       "school": "ZAM-Steiermark",
       "start":"2026",
       "end": "",
-      "description": "technical prequalification course for the IT-field."
+      "description": "Technical prequalification in the IT-field."
     },
     {
       "degree": "Webdesign Course",
       "school": "WIFI Graz",
       "start": "2014",
       "end": "",
-      "description": "Basics in webdesign, completed with excellent success."
+      "description": "Completed the course with excellent success."
     },
     {
       "degree": "Grafic- and Communication Design",
       "school": "HTBLVA Ortwein",
       "start": "2010 - ",
       "end": "2014",
-      "description": "Basics in Grafic- and Communication Designs, internship at a company."
+      "description": "Completed with diploma in Graphics, Design and Communication design"
     }
 
   ],

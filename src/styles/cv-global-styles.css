@@ -125,7 +125,8 @@ p {
 }
 
 a {
-	color: var(--link);
+	font-weight: 600;
+    color: #1a292f;
 }
 
 a:hover {
@@ -188,7 +189,11 @@ a:hover {
 }
 
 .section-title {
-	font-size: 1.4rem; /* section h2 */
-	color: var(--ink);
-	margin-bottom: 0;
+	
+    font-size: 1.5rem;
+    color: #89c6c6;
+    margin-bottom: 0;
+    padding: 10px;
+    border-radius: 6px;
+    background:#000;
 }
