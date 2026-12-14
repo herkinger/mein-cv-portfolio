@@ -5,10 +5,14 @@
  * Intentionally not built yet — add the HTML yourself.
  * Props come from cv-raw-data.json → cvDownload (buttonLabel + file).
  */
-import type { DownloadButtonProps as Props } from '../../types/cv';
+
 import { Icon } from 'astro-icon/components';
+import type { DownloadButtonProps as Props } from '../../types/cv';
+
+/* Text and PDF path from the parent (from JSON). */
 const { buttonLabel, file } = Astro.props;
 
+/* Add the site base (/astro-beginner-cv) in front, or the PDF 404s. */
 const pdfHref = `${import.meta.env.BASE_URL.replace(/\/$/, '')}/${file.replace(/^\//, '')}`;
 ---
 

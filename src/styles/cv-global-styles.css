@@ -143,6 +143,7 @@ a:hover {
 	max-width: var(--content-width);
 	margin: var(--space) auto;
 	padding: calc(var(--space) * 1.5);
+	border-radius:5px;
 	
 	/* Notebook paper look */
 	/* #fffdfa — cream sheet */

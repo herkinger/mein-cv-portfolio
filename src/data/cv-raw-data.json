@@ -139,7 +139,7 @@
   "cvDownload": {
     "heading": "Download my CV",
     "buttonLabel": "Open PDF",
-    "file": "public/cv-pdf/cv.pdf"
+    "file": "/cv-pdf/cv.pdf"
   },
   "footer": {
     "backToTop": {
